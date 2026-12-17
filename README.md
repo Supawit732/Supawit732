@@ -1,6 +1,6 @@
 <div align="center">
 
-# Supawit Leelachayakul (Marwin)
+# Supawit Leelachayakul (Mawin)
 
 3rd-year Digital Science and Technology  
 Kasetsart University, Sriracha Campus, Thailand
