@@ -9,7 +9,6 @@ Open to software engineering, data, and digital technology opportunities.
 
 [![GitHub](https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=white)](https://github.com/Supawit732)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/supawit-leelachayakul-94a46031b)
-[![Email](https://img.shields.io/badge/Email-mawinlee.1509@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:mawinlee.1509@gmail.com)
 
 </div>
 
@@ -54,6 +53,12 @@ I build practical software across full-stack web, mobile apps (iOS and React Nat
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=white)
+
+## Certifications
+
+- **Google Data Analytics** (3 courses), Coursera, 2026
+- **Cybersecurity Training** (12 hours), DAT × KU Sriracha, Nov 2025
+- **NCSA Basic Cybersecurity**, Nov 2025
 
 ## Featured Projects
 
