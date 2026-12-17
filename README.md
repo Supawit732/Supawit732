@@ -1,9 +1,9 @@
 <div align="center">
 
-# Supawit Leelachayakul (Mawin)
-
-3rd-year Digital Science and Technology  
-Kasetsart University, Sriracha Campus, Thailand
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
+  <img alt="Supawit Leelachayakul (Mawin) — Digital Science & Technology" src="./assets/banner-light.svg" width="100%" />
+</picture>
 
 Open to software engineering, data, and digital technology opportunities.
 
